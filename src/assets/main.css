@@ -1,0 +1,215 @@
+:root,
+:root[data-theme='light'] {
+  --app-bg: #f7f8fa;
+  --app-bg-el: #ffffff;
+  --app-text: #323233;
+  --app-text-sub: #969799;
+  --app-card-bg: #ffffff;
+  --app-divider: #ebedf0;
+  --app-accent: #1989fa;
+  --app-danger: #ee0a24;
+  --app-warning: #b26a00;
+  --app-private: #ff976a;
+  --app-warning-soft: rgba(245, 166, 35, 0.14);
+  --gh-avatar-bg: #e6e8eb;
+  --app-field-bg: #eef0f2;
+  --app-radius-sm: 8px;
+  --app-radius-md: 12px;
+  --app-radius-lg: 16px;
+  --app-shadow-sm: 0 1px 2px rgba(31, 35, 40, 0.04);
+  --app-shadow-md: 0 2px 8px rgba(31, 35, 40, 0.06);
+  --app-avatar-sm: 40px;
+  --app-avatar-md: 48px;
+  --app-avatar-lg: 64px;
+  color-scheme: light;
+
+  --van-primary-color: #1989fa;
+  --van-background: #f7f8fa;
+  --van-background-2: #ffffff;
+  --van-background-3: #ffffff;
+  --van-text-color: #323233;
+  --van-text-color-2: #969799;
+  --van-text-color-3: #c8c9cc;
+  --van-border-color: #ebedf0;
+  --van-popup-background: #ffffff;
+  --van-cell-background: #ffffff;
+  --van-cell-background-light: #ffffff;
+  --van-dropdown-menu-background: #ffffff;
+  --van-dropdown-item-background: #ffffff;
+  --van-tabbar-background: #ffffff;
+  --van-tabbar-item-text-color: #969799;
+  --van-sidebar-background: #f7f8fa;
+}
+
+:root[data-theme='dark'] {
+  --app-bg: #15181f;
+  --app-bg-el: #1c2029;
+  --app-text: #e5e7eb;
+  --app-text-sub: #8b909c;
+  --app-card-bg: #1c2029;
+  --app-divider: #2c3240;
+  --app-accent: #4c9aff;
+  --app-danger: #ff6b7a;
+  --app-warning: #f0b35a;
+  --app-private: #ffb38a;
+  --app-warning-soft: rgba(240, 179, 90, 0.18);
+  --app-field-bg: #262b35;
+  --gh-avatar-bg: #2c3240;
+  --app-radius-sm: 8px;
+  --app-radius-md: 12px;
+  --app-radius-lg: 16px;
+  --app-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --app-shadow-md: 0 2px 8px rgba(0, 0, 0, 0.4);
+  --app-avatar-sm: 40px;
+  --app-avatar-md: 48px;
+  --app-avatar-lg: 64px;
+  color-scheme: dark;
+
+  --van-primary-color: #4c9aff;
+  --van-success-color: #49c17a;
+  --van-danger-color: #ff6b7a;
+  --van-warning-color: #f0b35a;
+  --van-background: #15181f;
+  --van-background-2: #1c2029;
+  --van-background-3: #262b35;
+  --van-text-color: #e5e7eb;
+  --van-text-color-2: #a5aab5;
+  --van-text-color-3: #6f7684;
+  --van-border-color: #2c3240;
+  --van-active-color: #262b35;
+  --van-popup-background: #1c2029;
+  --van-dialog-background: #1c2029;
+  --van-overlay-background: rgba(0, 0, 0, 0.72);
+  --van-cell-background: #1c2029;
+  --van-cell-background-light: #262b35;
+  --van-field-input-text-color: #e5e7eb;
+  --van-field-placeholder-text-color: #6f7684;
+  --van-dropdown-menu-background: #1c2029;
+  --van-dropdown-item-background: #1c2029;
+  --van-tabbar-background: #1c2029;
+  --van-tabbar-item-text-color: #8b909c;
+  --van-sidebar-background: #15181f;
+  --van-action-sheet-item-background: #1c2029;
+  --van-action-sheet-cancel-padding-color: #15181f;
+  --van-action-sheet-cancel-background: #1c2029;
+  --van-nav-bar-background: #1c2029;
+  --van-nav-bar-icon-color: #e5e7eb;
+  --van-nav-bar-text-color: #e5e7eb;
+  --van-nav-bar-title-text-color: #e5e7eb;
+  --van-tabs-nav-background: #1c2029;
+  --van-tab-text-color: #8b909c;
+  --van-tab-active-text-color: #e5e7eb;
+  --van-field-label-color: #a5aab5;
+}
+
+:root[data-theme='dark'] .van-nav-bar,
+:root[data-theme='dark'] .van-tabbar,
+:root[data-theme='dark'] .van-cell-group,
+:root[data-theme='dark'] .van-tabs__nav,
+:root[data-theme='dark'] .van-dropdown-menu__bar {
+  background: var(--app-card-bg);
+}
+
+:root[data-theme='dark'] .van-search__content,
+:root[data-theme='dark'] .van-field__control,
+:root[data-theme='dark'] .van-dropdown-menu__bar {
+  background: var(--app-field-bg);
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--app-bg);
+  color: var(--app-text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+#app {
+  max-width: 520px;
+  margin: 0 auto;
+  min-height: 100vh;
+  position: relative;
+  background: var(--app-bg);
+}
+
+.page {
+  min-height: 100vh;
+  padding: 12px;
+  padding-bottom: calc(66px + env(safe-area-inset-bottom));
+  background: var(--app-bg);
+}
+
+/* 设置类子页面：nav-bar 下的控件统一留呼吸间距，避免贴顶拥挤 */
+.page > .van-nav-bar + .van-cell-group,
+.page > .van-nav-bar + .van-tabs,
+.page > .van-nav-bar + .group-switch {
+  margin-top: 4px;
+}
+.page > .van-cell-group + .van-cell-group,
+.page > .van-tabs + .van-cell-group {
+  margin-top: 12px;
+}
+
+/* 通用工具类 */
+.flex {
+  display: flex;
+  align-items: center;
+}
+.flex-1 {
+  flex: 1;
+  min-width: 0;
+}
+.ellipsis {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.avatar {
+  width: var(--app-avatar-sm);
+  height: var(--app-avatar-sm);
+  border-radius: 50%;
+  background: var(--gh-avatar-bg);
+  flex-shrink: 0;
+  object-fit: cover;
+}
+.gap-8 {
+  gap: 8px;
+}
+.gap-12 {
+  gap: 12px;
+}
+.mt-8 {
+  margin-top: 8px;
+}
+.mt-12 {
+  margin-top: 12px;
+}
+
+/* 统一卡片样式 */
+.card {
+  background: var(--app-card-bg);
+  border-radius: var(--app-radius-md);
+  border: 1px solid var(--app-divider);
+}
+
+/* 分区标题 */
+.section-title {
+  padding: 2px 4px 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--app-text-sub);
+  letter-spacing: 0.5px;
+}
+
+/* 顶栏统一下方留白，避免功能块贴顶 */
+.ios-topbar {
+  height: env(safe-area-inset-top, 0px);
+}
